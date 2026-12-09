@@ -68,3 +68,27 @@ export function TourBanner({ slug, context }: { slug: string; context: string })
     </a>
   )
 }
+
+/** Booking bar fixed to the bottom of the screen while reading a guide. */
+export function TourStickyBar({ slug, context }: { slug: string; context: string }) {
+  const [tour] = toursFor(`${slug} ${context}`, 1)
+  return (
+    <div className="fixed inset-x-0 bottom-0 z-40 border-t bg-background/95 shadow-[0_-4px_16px_rgba(0,0,0,0.08)] backdrop-blur">
+      <div className="container mx-auto flex max-w-4xl items-center gap-3 px-4 py-3">
+        <img src={tour.image} alt="" loading="lazy" className="hidden h-10 w-14 flex-none rounded object-cover sm:block" />
+        <p className="min-w-0 flex-1 truncate text-sm font-semibold">
+          <span className="text-primary">Free cancellation: </span>
+          {tour.title}
+        </p>
+        <a
+          href={viatorLink(tour.path, `blog-${slug}-sticky-${tour.id}`)}
+          target="_blank"
+          rel="noopener noreferrer sponsored"
+          className="inline-flex flex-none items-center gap-1 rounded-md bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground hover:opacity-90"
+        >
+          Check prices <ExternalLink className="h-4 w-4" />
+        </a>
+      </div>
+    </div>
+  )
+}

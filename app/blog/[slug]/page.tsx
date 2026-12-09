@@ -3,7 +3,7 @@ import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { ArrowLeft, Calendar, Clock, Facebook, Twitter, Linkedin, MessageCircle } from "lucide-react"
 import { blogPosts } from "@/lib/blog-data"
-import { TourCta, TourBanner } from "@/components/tour-cta"
+import { TourCta, TourBanner, TourStickyBar } from "@/components/tour-cta"
 
 export async function generateStaticParams() {
   return blogPosts.map((post) => ({
@@ -104,7 +104,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       </section>
 
       {/* Content */}
-      <article className="py-16 bg-background">
+      <article className="pt-16 pb-28 bg-background">
         <div className="container mx-auto px-4 max-w-4xl">
           <div className="mb-8">
             <Button variant="ghost" size="sm" asChild>
@@ -122,6 +122,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           </div>
 
           <TourCta slug={post.slug} context={`${post.title} ${post.category}`} />
+          <TourStickyBar slug={post.slug} context={`${post.title} ${post.category}`} />
 
           {/* Share */}
           <div className="mt-12 pt-8 border-t">

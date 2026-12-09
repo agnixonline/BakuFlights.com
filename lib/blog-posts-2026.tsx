@@ -629,7 +629,7 @@ export const newBlogPosts = [
   },
   {
     slug: "azerbaijan-e-visa-guide",
-    title: "Azerbaijan e-Visa (ASAN Visa): Cost, Processing Time and How to Apply",
+    title: "Azerbaijan e-Visa 2026: Fee ($25–30), Processing Time and How to Apply",
     category: "Travel Tips",
     excerpt:
       "Do you need a visa for Azerbaijan? How to apply for the ASAN e-visa on evisa.gov.az, what it costs, how long it takes, the documents you need and the mistakes to avoid.",

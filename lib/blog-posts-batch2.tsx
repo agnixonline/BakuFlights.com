@@ -1320,7 +1320,7 @@ function TrainContent() {
 export const batch2Posts = [
   {
     slug: "baku-weather-by-month",
-    title: "Baku Weather by Month: Temperatures and What to Pack",
+    title: "Baku Weather by Month: Temperatures, Best Months and What to Pack",
     category: "Travel Tips",
     excerpt:
       "Baku weather month by month, with average high and low temperatures, the famous wind, the best months to visit and what to pack in every season.",
@@ -1346,7 +1346,7 @@ export const batch2Posts = [
   },
   {
     slug: "is-baku-expensive",
-    title: "Is Baku Expensive? Trip Costs and Daily Budget for 2026",
+    title: "Is Baku Expensive? Real Prices and Daily Budget for 2026 (Cheap vs Mid-Range)",
     category: "Travel Tips",
     excerpt:
       "How much a trip to Baku costs: real prices for transport, food, hotels and sights in manat and dollars, plus budget, mid-range and comfort daily budgets.",
